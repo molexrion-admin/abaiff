@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abaiff.ca/sitemap.xml
